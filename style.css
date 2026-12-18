@@ -1,0 +1,50 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f4f4f4;
+	margin: 0;
+	padding: 20px;
+}
+
+.container {
+	max-width: 600px;
+	margin: 0 auto;
+	background-color: #ffffff;
+	padding: 20px;
+	border-radius: 8px;
+}
+
+h1 {
+	text-align: center;
+	color: #333333;
+}
+
+.case {
+	padding: 10px;
+	margin-bottom: 10px;
+	border-left: 5px solid #cccccc;
+	background-color: #fafafa;
+}
+
+.case p {
+	margin: 4px 0;
+}
+
+.success {
+	border-left-color: green;
+	color: green;
+}
+
+.error {
+	border-left-color: red;
+	color: red;
+}
+
+.case h3 {
+	margin: 0 0 5px 0;
+	color: #333333;
+}
+
+.case ul {
+	margin: 0;
+	padding-left: 20px;
+}
